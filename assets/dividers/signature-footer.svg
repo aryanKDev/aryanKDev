@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" width="1000" height="124" role="img" aria-label="ARYAN (@aryanKDev) Signature Footer">
+  <defs>
+    <pattern id="g_ft" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#101010" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="124" fill="#050505"/>
+  <rect width="1000" height="124" fill="url(#g_ft)"/>
+  <rect x="12" y="12" width="976" height="100" fill="#0B0B0B" stroke="#252525" stroke-width="1.2"/>
+  <polyline points="12,26 12,12 26,12" fill="none" stroke="#B8B8B8" stroke-width="1.8"/>
+  <polyline points="974,12 988,12 988,26" fill="none" stroke="#B8B8B8" stroke-width="1.8"/>
+  <polyline points="12,98 12,112 26,112" fill="none" stroke="#B8B8B8" stroke-width="1.8"/>
+  <polyline points="974,112 988,112 988,98" fill="none" stroke="#B8B8B8" stroke-width="1.8"/>
+
+  <line x1="220" y1="36" x2="466" y2="36" stroke="#252525" stroke-width="1"/>
+  <polygon points="500,29 507,36 500,43 493,36" fill="#050505" stroke="#EAEAEA" stroke-width="1.2"/>
+  <circle cx="500" cy="36" r="1.8" fill="#FFFFFF"/>
+  <line x1="534" y1="36" x2="780" y2="36" stroke="#252525" stroke-width="1"/>
+
+  <text x="500" y="64" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="7">ARYAN</text>
+  <text x="500" y="83" text-anchor="middle" fill="#B8B8B8" font-family="Consolas, monospace" font-size="10.2" letter-spacing="1.8">BUILT ON CURIOSITY. DRIVEN BY INNOVATION.</text>
+  <text x="500" y="99" text-anchor="middle" fill="#858585" font-family="Consolas, monospace" font-size="9" letter-spacing="1.6">@aryanKDev · DESIGNED WITH PRECISION. ENGINEERED WITH PURPOSE.</text>
+</svg>

@@ -1,0 +1,45 @@
+name: Generate Monochrome Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/contribution/github-contribution-snake.gif"
+      - "assets/contribution/github-contribution-snake.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate monochrome contribution snake GIF and SVG
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribution/github-contribution-snake.gif?color_snake=#FFFFFF&color_dots=#121212,#2E2E2E,#585858,#9A9A9A,#EAEAEA&color_background=#050505
+            assets/contribution/github-contribution-snake.svg?color_snake=#FFFFFF&color_dots=#121212,#2E2E2E,#585858,#9A9A9A,#EAEAEA
+
+      - name: Commit updated snake assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution/github-contribution-snake.gif assets/contribution/github-contribution-snake.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update monochrome contribution snake [skip ci]"
+            git push
+          fi

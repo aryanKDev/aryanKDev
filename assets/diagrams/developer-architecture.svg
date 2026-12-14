@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Full-Stack and Systems Architecture Blueprint">
+  <defs>
+    <pattern id="g1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#111111" stroke-width="1"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#B8B8B8"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="360" fill="#050505"/>
+  <rect width="1000" height="360" fill="url(#g1)"/>
+  <rect x="12" y="12" width="976" height="336" fill="none" stroke="#252525" stroke-width="1.2"/>
+
+  <text x="30" y="40" fill="#858585" font-family="Consolas, monospace" font-size="11" letter-spacing="2">DIAGRAM 01 // SYSTEMS ARCHITECTURE BLUEPRINT</text>
+  <text x="970" y="40" text-anchor="end" fill="#B8B8B8" font-family="Consolas, monospace" font-size="11">CLIENT · SECURITY · SERVICES · DATA</text>
+  <line x1="30" y1="54" x2="970" y2="54" stroke="#252525" stroke-width="1"/>
+
+  <!-- Column 1: Client Interfaces -->
+  <rect x="30" y="76" width="210" height="248" fill="#0B0B0B" stroke="#252525" stroke-width="1.2"/>
+  <rect x="30" y="76" width="210" height="30" fill="#121212"/>
+  <text x="44" y="95" fill="#FFFFFF" font-family="Consolas, monospace" font-size="11" font-weight="bold">01 // CLIENT LAYER</text>
+  <rect x="44" y="122" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="54" y="143" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Web SPAs</text>
+  <text x="54" y="161" fill="#858585" font-family="Consolas, monospace" font-size="9.5">React 18/19 · Vite · Tailwind</text>
+  <rect x="44" y="188" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="54" y="209" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Android Native Bridge</text>
+  <text x="54" y="227" fill="#858585" font-family="Consolas, monospace" font-size="9.5">React Native · TypeScript</text>
+  <rect x="44" y="254" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="54" y="275" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Agricultural AI UI</text>
+  <text x="54" y="293" fill="#858585" font-family="Consolas, monospace" font-size="9.5">HTML5 · CSS3 · JS · Chart.js</text>
+
+  <!-- Column 2: Security & Edge -->
+  <rect x="272" y="76" width="210" height="248" fill="#0B0B0B" stroke="#252525" stroke-width="1.2"/>
+  <rect x="272" y="76" width="210" height="30" fill="#121212"/>
+  <text x="286" y="95" fill="#FFFFFF" font-family="Consolas, monospace" font-size="11" font-weight="bold">02 // SECURITY BOUNDARY</text>
+  <rect x="286" y="122" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="296" y="143" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Token &amp; Session Guard</text>
+  <text x="296" y="161" fill="#858585" font-family="Consolas, monospace" font-size="9.5">JWT · HttpOnly Refresh</text>
+  <rect x="286" y="188" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="296" y="209" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Access &amp; Hardening</text>
+  <text x="296" y="227" fill="#858585" font-family="Consolas, monospace" font-size="9.5">Spring Security · Helmet · RBAC</text>
+  <rect x="286" y="254" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="296" y="275" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Device Crypto Layer</text>
+  <text x="296" y="293" fill="#858585" font-family="Consolas, monospace" font-size="9.5">Keystore · Argon2id · AES-GCM</text>
+
+  <!-- Column 3: Service & AI Core -->
+  <rect x="514" y="76" width="214" height="248" fill="#0B0B0B" stroke="#252525" stroke-width="1.2"/>
+  <rect x="514" y="76" width="214" height="30" fill="#121212"/>
+  <text x="528" y="95" fill="#FFFFFF" font-family="Consolas, monospace" font-size="11" font-weight="bold">03 // COMPUTE &amp; AI CORE</text>
+  <rect x="528" y="122" width="186" height="52" fill="#121212" stroke="#303030"/>
+  <text x="538" y="143" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Spring Boot Services</text>
+  <text x="538" y="161" fill="#858585" font-family="Consolas, monospace" font-size="9.5">Java 23 · RestClient Sync</text>
+  <rect x="528" y="188" width="186" height="52" fill="#121212" stroke="#303030"/>
+  <text x="538" y="209" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">MERN REST Backend</text>
+  <text x="538" y="227" fill="#858585" font-family="Consolas, monospace" font-size="9.5">Node.js · Express · Gemini</text>
+  <rect x="528" y="254" width="186" height="52" fill="#121212" stroke="#303030"/>
+  <text x="538" y="275" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">AI &amp; RAG Intelligence</text>
+  <text x="538" y="293" fill="#858585" font-family="Consolas, monospace" font-size="9.5">Flask 3.x · TensorFlow · FAISS</text>
+
+  <!-- Column 4: Persistence -->
+  <rect x="760" y="76" width="210" height="248" fill="#0B0B0B" stroke="#252525" stroke-width="1.2"/>
+  <rect x="760" y="76" width="210" height="30" fill="#121212"/>
+  <text x="774" y="95" fill="#FFFFFF" font-family="Consolas, monospace" font-size="11" font-weight="bold">04 // DATA PERSISTENCE</text>
+  <rect x="774" y="122" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="784" y="143" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Relational Schemas</text>
+  <text x="784" y="161" fill="#858585" font-family="Consolas, monospace" font-size="9.5">MySQL 8.4 · TiDB Cloud</text>
+  <rect x="774" y="188" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="784" y="209" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Document Clusters</text>
+  <text x="784" y="227" fill="#858585" font-family="Consolas, monospace" font-size="9.5">MongoDB · Mongoose ODM</text>
+  <rect x="774" y="254" width="182" height="52" fill="#121212" stroke="#303030"/>
+  <text x="784" y="275" fill="#EAEAEA" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Encrypted Vault DB</text>
+  <text x="784" y="293" fill="#858585" font-family="Consolas, monospace" font-size="9.5">SQLCipher · Room · MMKV</text>
+
+  <!-- Orthogonal flow arrows -->
+  <line x1="240" y1="200" x2="270" y2="200" stroke="#B8B8B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="482" y1="200" x2="512" y2="200" stroke="#B8B8B8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="728" y1="200" x2="758" y2="200" stroke="#B8B8B8" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>
